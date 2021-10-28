@@ -25,7 +25,7 @@ At the very minimum you will need to be able to see some sort of  identifier suc
 You may also see a bunch of other fields in here such as first  name, last name, email, etc depending on what the IdP has 'released'. 
 Use this test page to cut and paste the exact key names in the next steps to avoid subtle typo errors.
 
-## Step 6: Add the bindings for attributes into Moodle.**
+## Step 6: Add the config for matching attributes into Moodle.**
 The key settings to refine here are 'idpattr' and 'mdlattr' which  tells Moodle which saml attribute to look for on the SAML side and which Moodle account field to align it with.
 If the user accounts are already present in Moodle, there should be no more bindings to configure. If the plugin is configured to autocreate user accounts from the IdP, mappings will need to be setup. The best idea is to update all fields on login,  ie set 'field_updatelocal_firstname' to 'On every login' for all the  fields you populate. 
 Often the issue here will be that you want to populate fields  with data which isn't in the SAML attributes in step 5. This will need to be fixed at the IdP level to add in all the fields they want. Moodle has limited ability do do anything with these values so they should ideally be ready  to go as is.
