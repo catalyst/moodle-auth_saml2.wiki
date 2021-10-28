@@ -27,6 +27,8 @@ Use this test page to cut and paste the exact key names in the next steps to avo
 
 ## Step 6: Add the config for matching attributes into Moodle.**
 The key settings to refine here are 'idpattr' and 'mdlattr' which  tells Moodle which saml attribute to look for on the SAML side and which Moodle account field to align it with.
-If the user accounts are already present in Moodle, there should be no more bindings to configure. If the plugin is configured to autocreate user accounts from the IdP, mappings will need to be setup. The best idea is to update all fields on login,  ie set 'field_updatelocal_firstname' to 'On every login' for all the  fields you populate. 
+
+If the user accounts are already present in Moodle, there should be no more mappings to configure. If the plugin is configured to autocreate user accounts from the IdP, mappings will need to be setup. The best idea is to update all fields on login,  ie set 'field_updatelocal_firstname' to 'On every login' for all the  fields you populate. 
 Often the issue here will be that you want to populate fields  with data which isn't in the SAML attributes in step 5. This will need to be fixed at the IdP level to add in all the fields they want. Moodle has limited ability do do anything with these values so they should ideally be ready  to go as is.
+
 When setting up autocreate you can repeatedly delete the test user and relogin as them over and over as new fields are setup to ensure its  all working. A small cheat you can do to make this faster is just delete the Moodle user but don't logout of the IdP and it should just create it again on the spot when you reload the page. 
